@@ -50,3 +50,23 @@ ESP-IDF 需要安装一些必备工具，才能围绕 ESP32-C3 构建固件，�
 通过[链接](https://dl.espressif.com/dl/esp-idf/?idf=4.4)选择离线安装包。
 
 ![](image/esp-idf-download-link.png)
+
+## 3.2 安装内容
+
+安装程序会安装以下组件：
+
+- 内置的 Python
+- 交叉编译器
+- OpenOCD
+- CMake 和 Ninja 编译工具
+- ESP-IDF
+
+安装程序允许将程序下载到现有的 ESP-IDF 目录。推荐将 ESP-IDF 下载到 `%userprofile%\Desktop\esp-idf` 目录下，其中 `%userprofile%` 代表家目录。
+
+## 3.3 启动ESP-IDF环境
+
+安装结束时，如果勾选了 `Run ESP-IDF PowerShell Environment` 或 `Run ESP-IDF Command Prompt (cmd.exe)`，安装程序会在选定的提示符窗口启动 ESP-IDF。
+
+`Run ESP-IDF PowerShell Environment`：
+
+<figure><img src="image/esp-idf-installer-screenshot-powershell.png"><figcaption>完成 ESP-IDF 工具安装向导时运行 Run ESP-IDF PowerShell Environment</figcaption></figure>
