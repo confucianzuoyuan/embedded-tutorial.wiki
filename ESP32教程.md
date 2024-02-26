@@ -31,7 +31,7 @@ ESP32-C3 采用 40 nm 工艺制成，具有最佳的功耗性能、射频性能�
 - 编译构建工具 —— CMake 和 Ninja 编译构建工具，用于编译 ESP32-C3 应用程序；
 - 获取 ESP-IDF 软件开发框架。该框架已经基本包含 ESP32-C3 使用的 API（软件库和源代码）和运行 **工具链** 的脚本；
 
-# 3. 安装开发工具esp-idf
+# 3. 安装开发工具ESP-IDF
 
 ESP-IDF 需要安装一些必备工具，才能围绕 ESP32-C3 构建固件，包括 Python、Git、交叉编译器、CMake 和 Ninja 编译工具等。
 
@@ -44,3 +44,9 @@ ESP-IDF 需要安装一些必备工具，才能围绕 ESP32-C3 构建固件，�
 > - 除非操作系统配置为支持 Unicode UTF-8，否则 Python 或 ESP-IDF 的安装路径中也不能包括特殊字符（非 ASCII 码字符）
 >
 > 系统管理员可以通过如下方式将操作系统配置为支持 Unicode UTF-8：控制面板-更改日期、时间或数字格式-管理选项卡-更改系统地域-勾选选项 “Beta：使用 Unicode UTF-8 支持全球语言”-点击确定-重启电脑。
+
+## 3.1 离线安装ESP-IDF
+
+通过[链接](https://dl.espressif.com/dl/esp-idf/?idf=4.4)选择离线安装包。
+
+![](image/esp-idf-download-link.png)
