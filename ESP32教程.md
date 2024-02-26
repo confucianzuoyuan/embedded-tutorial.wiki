@@ -69,4 +69,6 @@ ESP-IDF 需要安装一些必备工具，才能围绕 ESP32-C3 构建固件，�
 
 `Run ESP-IDF PowerShell Environment`：
 
-<figure><img src="image/esp-idf-installer-screenshot-powershell.png"><figcaption>完成 ESP-IDF 工具安装向导时运行 Run ESP-IDF PowerShell Environment</figcaption></figure>
+<figure>
+  <img src="image/esp-idf-installer-screenshot-powershell.png" title="完成 ESP-IDF 工具安装向导时运行 Run ESP-IDF PowerShell Environment">
+</figure>
